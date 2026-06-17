@@ -289,7 +289,7 @@ export default function Home() {
       <div className="ideate-media-box blue-border">
         {/* Silakan ganti URL di bawah dengan link share frame/section Lo-Fi kamu */}
         <iframe 
-          src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/KiwTygykVmgSEqyK8zK6p0/Untitled?node-id=MAU_DIISI_NODE_ID_LOFI"
+          src="https://embed.figma.com/design/8LtWlbspRvt7lMaRFx0g2x/Untitled?node-id=0-1&embed-host=share"
           allowFullScreen
           title="Low-Fidelity Sketches Shopora"
         ></iframe>
