@@ -338,30 +338,30 @@ export default function Home() {
   </div>
 
   {/* Figma Prototype Embed Box */}
-  <div className="prototype-container">
-    <div className="prototype-embed-box">
-      {/* Ganti LINK_PROTOTYPE_FIGMA_KAMU dengan link embed prototype dari Figma.
-        Cara ambilnya: Di Figma klik Share -> Kanan bawah klik "Get embed code" -> Ambil isi src-nya saja.
-      */}
-      <iframe 
-        src="https://embed.figma.com/design/8LtWlbspRvt7lMaRFx0g2x/Untitled?node-id=347-8&embed-host=share" 
-        allowFullScreen
-        title="Shopora High-Fidelity Prototype"
-      ></iframe>
-    </div>
+  
+{/* Figma Prototype Embed Box */}
+<div className="prototype-container">
+  <div className="prototype-embed-box">
+    <iframe
+      src="https://embed.figma.com/proto/8LtWlbspRvt7lMaRFx0g2x/Untitled?node-id=347-1088&scaling=scale-down&content-scaling=fixed&page-id=347%3A8&starting-point-node-id=347%3A1140&show-proto-sidebar=1&embed-host=share"
+      allowFullScreen
+      title="Shopora Interactive Prototype"
+    ></iframe>
   </div>
+</div>
 
-  {/* Button Action Terbuka Full Screen */}
-  <div className="prototype-action">
-    <a 
-      href="LINK_PROTOTYPE_FIGMA_KAMU" 
-      target="_blank" 
-      rel="noopener noreferrer" 
-      className="btn-figma-full"
-    >
-      Buka di Figma (Full Screen)
-    </a>
-  </div>
+{/* Tombol Buka Prototype */}
+<div className="prototype-action">
+  <a
+    href="https://www.figma.com/proto/8LtWlbspRvt7lMaRFx0g2x/Untitled?node-id=347-1088"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="btn-figma-full"
+  >
+    Buka Prototype (Full Screen)
+  </a>
+</div>
+
 
 </section>
 <section id="creator" className="creator-section">
