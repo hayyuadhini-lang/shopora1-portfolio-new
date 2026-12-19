@@ -344,7 +344,7 @@ export default function Home() {
         Cara ambilnya: Di Figma klik Share -> Kanan bawah klik "Get embed code" -> Ambil isi src-nya saja.
       */}
       <iframe 
-        src="https://embed.figma.com/proto/8LtWlbspRvt7lMaRFx0g2x/Untitled?node-id=347-1808&scaling=scale-down&content-scaling=fixed&page-id=347%3A8&starting-point-node-id=347%3A1148&show-proto-sidebar=1&embed-host=share" 
+        src="https://embed.figma.com/design/8LtWlbspRvt7lMaRFx0g2x/Untitled?node-id=347-8&embed-host=share" 
         allowFullScreen
         title="Shopora High-Fidelity Prototype"
       ></iframe>
