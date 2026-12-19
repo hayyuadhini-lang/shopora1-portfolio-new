@@ -363,6 +363,294 @@ export default function Home() {
 </div>
 
 
+{/* ==========================================
+    5. TEST - SHOPORA
+========================================== */}
+
+<section id="testing" className="test-section">
+
+  {/* HEADER */}
+  <div className="test-header">
+    <h2>5. Test</h2>
+    <div className="test-line"></div>
+
+    <p>
+      Pengujian dilakukan untuk mengevaluasi
+      kemudahan penggunaan Shopora dalam membantu
+      pelaku UMKM mengelola toko dan konsumen
+      melakukan aktivitas belanja secara efisien,
+      nyaman, dan terpercaya.
+    </p>
+
+    <div className="test-task">
+      <strong>Contoh Task:</strong>
+      <p>
+        "Sebagai pelaku UMKM, tambahkan produk,
+        perbarui stok, dan pantau transaksi toko.
+        Sebagai pembeli, cari produk, masukkan
+        ke keranjang, dan lakukan checkout."
+      </p>
+    </div>
+  </div>
+
+  {/* KONTEN UTAMA */}
+  <div className="test-container">
+
+    {/* KOLOM KIRI */}
+    <div className="test-left">
+
+      <div className="test-photo-grid">
+        <div className="test-photo">
+          <img
+            src="/images/testing-shopora-1.png"
+            alt="Pengujian aplikasi Shopora oleh pengguna"
+          />
+        </div>
+
+        <div className="test-photo">
+          <img
+            src="/images/testing-shopora-2.png"
+            alt="Dokumentasi pengujian prototype Shopora"
+          />
+        </div>
+      </div>
+
+      <div className="test-profile">
+        <h3>Pengujian Aplikasi Shopora</h3>
+        <p>Usability Testing</p>
+        <p>
+          Evaluasi pengalaman pelaku UMKM
+          dan konsumen dalam menggunakan
+          prototype Shopora.
+        </p>
+      </div>
+
+      {/* FEEDBACK */}
+      <div className="test-card">
+        <h3>Feedback Pengguna</h3>
+
+        <div className="feedback-item">
+          <strong>Q1: Pengelolaan Inventaris</strong>
+          <p>
+            Apakah fitur penambahan produk dan
+            pengelolaan stok mudah digunakan?
+          </p>
+        </div>
+
+        <div className="feedback-item">
+          <strong>Q2: Antarmuka Aplikasi</strong>
+          <p>
+            Apakah tampilan dan navigasi Shopora
+            mudah dipahami?
+          </p>
+        </div>
+
+        <div className="feedback-item">
+          <strong>Q3: Kepercayaan Transaksi</strong>
+          <p>
+            Apakah informasi pesanan dan transaksi
+            memberikan rasa aman?
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    {/* KOLOM KANAN */}
+    <div className="test-right">
+
+      {/* METODE TESTING */}
+      <div className="test-card">
+        <h3>Metode Testing</h3>
+
+        <ul>
+          <li>
+            <strong>Metode:</strong> Usability Testing
+          </li>
+          <li>
+            <strong>Teknik:</strong> Task-based Testing
+            dan wawancara singkat
+          </li>
+          <li>
+            <strong>Objek:</strong> Prototype Shopora
+          </li>
+          <li>
+            <strong>Target:</strong> 1
+          </li>
+        </ul>
+      </div>
+
+      {/* HASIL PENGUJIAN */}
+      <div className="test-card">
+        <h3>Hasil Pengujian Task</h3>
+
+        <div className="test-table-wrapper">
+          <table className="test-table">
+            <thead>
+              <tr>
+                <th>Task</th>
+                <th>Status</th>
+                <th>Fokus Evaluasi</th>
+              </tr>
+            </thead>
+
+            
+            <tbody>
+              <tr>
+                <td>Menambahkan produk</td>
+                <td>
+                  <span className="test-success">✅ Berhasil</span>
+                </td>
+                <td>Kemudahan pengelolaan toko</td>
+              </tr>
+
+              <tr>
+                <td>Memperbarui stok</td>
+                <td>
+                  <span className="test-success">✅ Berhasil</span>
+                </td>
+                <td>Efisiensi inventaris</td>
+              </tr>
+
+              <tr>
+                <td>Mencari produk</td>
+                <td>
+                  <span className="test-success">✅ Berhasil</span>
+                </td>
+                <td>Kemudahan navigasi</td>
+              </tr>
+
+              <tr>
+                <td>Menambahkan ke keranjang</td>
+                <td>
+                  <span className="test-success">✅ Berhasil</span>
+                </td>
+                <td>Kenyamanan belanja</td>
+              </tr>
+
+              <tr>
+                <td>Melakukan checkout</td>
+                <td>
+                  <span className="test-success">✅ Berhasil</span>
+                </td>
+                <td>Kejelasan transaksi</td>
+              </tr>
+
+              <tr>
+                <td>Melihat detail transaksi</td>
+                <td>
+                  <span className="test-success">✅ Berhasil</span>
+                </td>
+                <td>Kepercayaan pengguna</td>
+              </tr>
+            </tbody>
+
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  {/* IMPROVEMENT */}
+  <div className="test-improvement">
+
+    <div className="test-card">
+      <h3>Hasil & Perbaikan (Improvement)</h3>
+
+      <div className="improvement-item">
+        <strong className="before">Before:</strong>
+        <p>
+          Pengelolaan inventaris terasa rumit
+          dan membutuhkan banyak langkah.
+        </p>
+
+        <strong className="after">After:</strong>
+        <p>
+          Menyediakan pengelolaan produk dan stok
+          dengan tampilan yang lebih terstruktur.
+        </p>
+      </div>
+
+      <div className="improvement-item">
+        <strong className="before">Before:</strong>
+        <p>
+          Antarmuka dan navigasi membingungkan
+          bagi pengguna dengan literasi digital
+          terbatas.
+        </p>
+
+        <strong className="after">After:</strong>
+        <p>
+          Menyederhanakan navigasi dan memperjelas
+          ikon serta fungsi setiap menu.
+        </p>
+      </div>
+
+      <div className="improvement-item">
+        <strong className="before">Before:</strong>
+        <p>
+          Informasi transaksi belum memberikan
+          gambaran yang jelas kepada pembeli.
+        </p>
+
+        <strong className="after">After:</strong>
+        <p>
+          Memperjelas detail pesanan, status
+          pembayaran, dan informasi transaksi.
+        </p>
+      </div>
+    </div>
+
+    <div className="test-card test-focus">
+      <h3>Fokus Evaluasi</h3>
+
+      <div className="focus-item">
+        <span>01</span>
+        <div>
+          <strong>Manajemen Inventaris</strong>
+          <p>Pengelolaan produk dan stok UMKM.</p>
+        </div>
+      </div>
+
+      <div className="focus-item">
+        <span>02</span>
+        <div>
+          <strong>Kemudahan Penggunaan</strong>
+          <p>Antarmuka yang sederhana dan inklusif.</p>
+        </div>
+      </div>
+
+      <div className="focus-item">
+        <span>03</span>
+        <div>
+          <strong>Kepercayaan Transaksi</strong>
+          <p>Informasi pesanan dan pembayaran yang jelas.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  {/* KESIMPULAN */}
+  <div className="test-conclusion">
+    <h3>Kesimpulan</h3>
+
+    <p>
+      Shopora dirancang sebagai solusi e-commerce
+      yang membantu pelaku UMKM dalam mengelola
+      inventaris dan mempermudah konsumen dalam
+      melakukan aktivitas belanja. Melalui proses
+      pengujian, desain dan fitur Shopora dievaluasi
+      untuk memastikan kemudahan penggunaan,
+      efisiensi operasional, serta meningkatkan
+      kepercayaan pengguna dalam bertransaksi.
+    </p>
+  </div>
+
+</section>
+
+
 </section>
 <section id="creator" className="creator-section">
   
