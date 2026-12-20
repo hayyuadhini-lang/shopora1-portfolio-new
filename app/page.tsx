@@ -361,6 +361,7 @@ export default function Home() {
     Buka Prototype (Full Screen)
   </a>
 </div>
+</section>
 
 
 {/* ==========================================
@@ -370,8 +371,8 @@ export default function Home() {
 <section id="testing" className="test-section">
 
   {/* HEADER */}
-  <div className="test-header">
-    <h2 className="section-title">5. Test</h2>
+  <div className="ideate-header">
+    <h2>5. Test</h2>
     <div className="test-line"></div>
 
     <p>
@@ -647,8 +648,6 @@ export default function Home() {
       kepercayaan pengguna dalam bertransaksi.
     </p>
   </div>
-
-</section>
 
 
 </section>

@@ -1237,61 +1237,84 @@ body{
   }
 }
 
+.prototype-section {
+  position: relative;
+  height: auto;
+  min-height: auto;
+  overflow: visible;
+  padding-bottom: 100px;
+}
+
+.prototype-action {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  margin-bottom: 0;
+  z-index: 2;
+}
+
+.test-section {
+  position: relative;
+  z-index: 1;
+}
+
+
 
 /* ==========================================
-   5. TEST SECTION - SHOPORA
+   5. TEST SECTION - MENGIKUTI IDEATE
 ========================================== */
 
 .test-section {
-  background: #f7fafb;
-  color: #17383b;
-  padding: 100px 6%;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #f8fafc;
+  color: #1e293b;
+  padding: 100px 20px;
 }
 
 /* HEADER */
-
 .test-header {
-  max-width: 850px;
-  margin: 0 auto 55px;
   text-align: center;
+  margin-bottom: 60px;
 }
 
 .test-header h2 {
-  font-size: 48px;
-  font-weight: 800;
-  color: #07363b;
-  margin-bottom: 12px;
+  font-size: 36px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 10px;
+  line-height: 1.2;
 }
 
 .test-line {
-  width: 75px;
-  height: 5px;
-  background: #35cbd0;
-  border-radius: 10px;
-  margin: 0 auto 25px;
+  width: 60px;
+  height: 4px;
+  background-color: #3EDAE2;
+  margin: 0 auto 20px;
+  border-radius: 2px;
 }
 
 .test-header > p {
-  color: #647477;
-  font-size: 17px;
-  line-height: 1.8;
+  font-size: 16px;
+  color: #64748b;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.6;
 }
 
 .test-task {
-  margin-top: 25px;
+  max-width: 800px;
+  margin: 25px auto 0;
   line-height: 1.8;
-  color: #43575a;
-}
-
-.test-task p {
-  display: inline;
+  color: #475569;
+  text-align: center;
 }
 
 /* MAIN CONTAINER */
-
 .test-container {
-  max-width: 1200px;
-  margin: auto;
+  max-width: 1100px;
+  margin: 0 auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 30px;
@@ -1306,7 +1329,6 @@ body{
 }
 
 /* PHOTOS */
-
 .test-photo-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1327,13 +1349,13 @@ body{
 }
 
 /* CARDS */
-
 .test-profile,
 .test-card {
   background: #ffffff;
   padding: 28px;
   border-radius: 22px;
   box-shadow: 0 5px 25px rgba(4, 43, 47, 0.06);
+  border: 1px solid #e2e8f0;
 }
 
 .test-profile h3,
@@ -1357,7 +1379,6 @@ body{
 }
 
 /* FEEDBACK */
-
 .feedback-item {
   margin-bottom: 22px;
 }
@@ -1378,7 +1399,6 @@ body{
 }
 
 /* TABLE */
-
 .test-table-wrapper {
   width: 100%;
   overflow-x: auto;
@@ -1405,20 +1425,16 @@ body{
   line-height: 1.6;
 }
 
-.test-pending {
+.test-success {
   display: inline-block;
-  color: #a36a13;
-  background: #fff4d9;
-  padding: 5px 9px;
-  border-radius: 7px;
-  font-size: 11px;
+  color: #159653;
   font-weight: 700;
+  white-space: nowrap;
 }
 
 /* IMPROVEMENT */
-
 .test-improvement {
-  max-width: 1200px;
+  max-width: 1100px;
   margin: 35px auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1448,7 +1464,6 @@ body{
 }
 
 /* FOCUS */
-
 .focus-item {
   display: flex;
   gap: 17px;
@@ -1481,9 +1496,8 @@ body{
 }
 
 /* CONCLUSION */
-
 .test-conclusion {
-  max-width: 1200px;
+  max-width: 1100px;
   margin: 40px auto 0;
   background: #e5f5ef;
   border: 1px solid #cde9dd;
@@ -1503,12 +1517,8 @@ body{
   font-size: 16px;
 }
 
-/* ==========================================
-   RESPONSIVE MOBILE
-========================================== */
-
+/* MOBILE */
 @media (max-width: 768px) {
-
   .test-section {
     padding: 75px 18px;
   }
@@ -1518,7 +1528,7 @@ body{
   }
 
   .test-header h2 {
-    font-size: 35px;
+    font-size: 30px;
   }
 
   .test-header > p {
@@ -1545,93 +1555,11 @@ body{
     font-size: 19px;
   }
 
-  .test-table {
-    min-width: 480px;
-  }
-
   .test-conclusion {
     padding: 25px;
   }
 
   .test-conclusion p {
     font-size: 14px;
-  }
-}
-
-
-.test-success {
-  display: inline-block;
-  color: #4DE0A1;
-  font-weight: 700;
-  white-space: nowrap;
-}
-
-/* =================================
-   PERBAIKAN SECTION TEST
-================================= */
-
-.test-section {
-  background: #ffffff !important;
-  width: 100%;
-  max-width: none;
-  margin: 0;
-  padding: 100px 6% 80px;
-  box-sizing: border-box;
-  border-radius: 0;
-}
-
-/* Judul Test disamakan dengan Ideate */
-.test-section h2 {
-  font-size: clamp(2rem, 2.5vw, 2.75rem) !important;
-  font-weight: 700;
-  line-height: 1.2;
-  text-align: center;
-  margin-bottom: 20px;
-  color: #062f32;
-}
-
-/* Garis dekorasi */
-.test-section .section-divider {
-  width: 78px;
-  height: 5px;
-  background: #35c8ce;
-  border-radius: 10px;
-  margin: 0 auto 35px;
-}
-
-/* Deskripsi */
-.test-section p {
-  max-width: 1000px;
-  margin: 0 auto 25px;
-  text-align: center;
-  line-height: 1.8;
-  font-size: 18px;
-  color: #68777a;
-}
-
-/* Konten task */
-.test-section .test-task {
-  max-width: 1000px;
-  margin: 30px auto;
-  text-align: center;
-  line-height: 1.8;
-  font-size: 18px;
-  color: #45575a;
-}
-
-/* Responsif HP */
-@media (max-width: 768px) {
-  .test-section {
-    padding: 65px 20px;
-  }
-
-  .test-section h2 {
-    font-size: 30px !important;
-  }
-
-  .test-section p,
-  .test-section .test-task {
-    font-size: 15px;
-    line-height: 1.7;
   }
 }
