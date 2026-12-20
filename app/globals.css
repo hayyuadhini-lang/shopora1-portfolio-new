@@ -1565,3 +1565,73 @@ body{
   font-weight: 700;
   white-space: nowrap;
 }
+
+/* =================================
+   PERBAIKAN SECTION TEST
+================================= */
+
+.test-section {
+  background: #ffffff !important;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 100px 6% 80px;
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+/* Judul Test disamakan dengan Ideate */
+.test-section h2 {
+  font-size: clamp(2rem, 2.5vw, 2.75rem) !important;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #062f32;
+}
+
+/* Garis dekorasi */
+.test-section .section-divider {
+  width: 78px;
+  height: 5px;
+  background: #35c8ce;
+  border-radius: 10px;
+  margin: 0 auto 35px;
+}
+
+/* Deskripsi */
+.test-section p {
+  max-width: 1000px;
+  margin: 0 auto 25px;
+  text-align: center;
+  line-height: 1.8;
+  font-size: 18px;
+  color: #68777a;
+}
+
+/* Konten task */
+.test-section .test-task {
+  max-width: 1000px;
+  margin: 30px auto;
+  text-align: center;
+  line-height: 1.8;
+  font-size: 18px;
+  color: #45575a;
+}
+
+/* Responsif HP */
+@media (max-width: 768px) {
+  .test-section {
+    padding: 65px 20px;
+  }
+
+  .test-section h2 {
+    font-size: 30px !important;
+  }
+
+  .test-section p,
+  .test-section .test-task {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+}

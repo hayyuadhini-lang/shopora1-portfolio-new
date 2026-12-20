@@ -371,7 +371,7 @@ export default function Home() {
 
   {/* HEADER */}
   <div className="test-header">
-    <h2>5. Test</h2>
+    <h2 className="section-title">5. Test</h2>
     <div className="test-line"></div>
 
     <p>
