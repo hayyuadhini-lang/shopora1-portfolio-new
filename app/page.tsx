@@ -444,14 +444,14 @@ export default function Home() {
       <div className="test-photo-grid">
         <div className="test-photo">
           <img
-            src="/images/testing-shopora-1.png"
+            src="/images/testing-shopora-1.jpeg"
             alt="Pengujian aplikasi Shopora oleh pengguna"
           />
         </div>
 
         <div className="test-photo">
           <img
-            src="/images/testing-shopora-2.png"
+            src="/images/testing-shopora-1.jpeg"
             alt="Dokumentasi pengujian prototype Shopora"
           />
         </div>
