@@ -1734,3 +1734,41 @@ body{
   }
 }
 
+
+/* FIX IDEATE SECTION MOBILE */
+@media (max-width: 768px) {
+  .ideate-section {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 60px 16px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .ideate-container {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .ideate-section .priority-card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0 auto;
+    padding: 25px 20px;
+    box-sizing: border-box;
+  }
+
+  .ideate-section p,
+  .ideate-section li {
+    overflow-wrap: anywhere;
+    line-height: 1.7;
+  }
+}
+
