@@ -75,9 +75,13 @@ export default function Home() {
         Coba Prototype
       </a>
 
-      <a href="#about" className="secondary-btn">
-        Tentang Proyek
-      </a>
+      <a
+      href="https://www.figma.com/design/voNLwR6zSkMtmG79jC7eyw/Untitled?node-id=0-1"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Tentang Project
+    </a>
 
     </div>
 
