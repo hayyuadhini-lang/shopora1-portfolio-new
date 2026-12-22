@@ -714,7 +714,7 @@ export default function Home() {
       {/* Frame Foto Bulat Lengkung */}
       <div className="avatar-box">
         {/* Ganti src dengan foto formal atau foto andalan kamu */}
-        <img src="/images/foto-hayyu.png" alt="Hayyu Adhini Wahida" className="avatar-img" />
+        <img src="/images/foto-hayyu.jpeg" alt="Hayyu Adhini Wahida" className="avatar-img" />
       </div>
 
       {/* Identitas Diri */}
