@@ -77,6 +77,7 @@ export default function Home() {
 
       <a
       href="https://www.figma.com/design/voNLwR6zSkMtmG79jC7eyw/Untitled?node-id=0-1"
+      className="secondary-btn"
       target="_blank"
       rel="noopener noreferrer"
     >
@@ -451,7 +452,7 @@ export default function Home() {
 
         <div className="test-photo">
           <img
-            src="/images/testing-shopora-1.jpeg"
+            src="/images/testing-shopora-2.jpeg"
             alt="Dokumentasi pengujian prototype Shopora"
           />
         </div>
