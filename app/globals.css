@@ -79,31 +79,7 @@ body{
   font-size:48px;
   color:#14B8C4;
 }
-/* NAVBAR */
 
-.navbar{
-  position:fixed;
-  top:0;
-  left:0;
-  right:0;
-
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-
-  padding:20px 60px;
-
-  background:rgba(3,40,43,0.85);
-  backdrop-filter:blur(10px);
-
-  z-index:1000;
-}
-
-.nav-links{
-  display:flex;
-  gap:30px;
-  list-style:none;
-}
 
 .logo{
   display:flex;
@@ -121,17 +97,6 @@ body{
   object-fit:contain;
 }
 
-.nav-links a{
-  color:white;
-  text-decoration:none;
-  font-weight:500;
-}
-
-.nav-links a:hover{
-  color:#3EDAE2;
-}
-
-/* Hero turun supaya tidak ketutup navbar */
 
 .hero{
   padding-top:100px;
@@ -1563,3 +1528,85 @@ body{
     font-size: 14px;
   }
 }
+
+
+/* NAVBAR SHOPORA */
+.menu-toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    width: 100%;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    flex-wrap: nowrap;
+    box-sizing: border-box;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    flex-shrink: 0;
+  }
+
+  .logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+  }
+
+  .menu-toggle {
+    display: block;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    padding: 5px;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 10px 20px 20px;
+    margin: 0;
+    background: #03282D;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    overflow: visible;
+    white-space: normal;
+    box-sizing: border-box;
+    z-index: 999;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+    list-style: none;
+  }
+
+  .nav-links a {
+    display: block;
+    width: 100%;
+    padding: 14px 0;
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    box-sizing: border-box;
+  }
+}
+

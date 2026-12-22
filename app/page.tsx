@@ -1,21 +1,58 @@
+"use client";
+
+import { useState } from "react";
 export default function Home() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
     <main>
 
-      <nav className="navbar">
-    <div className="logo">
-      <img src="/images/logoE.png" alt="Shopora Logo" />
-      <span>Shopora</span>
-    </div>
+<nav className="navbar">
+  <div className="logo">
+    <img src="/images/logoE.png" alt="Shopora Logo" />
+    <span>Shopora</span>
+  </div>
 
-    <ul className="nav-links">
-  <li><a href="#empathize">Empathize</a></li>
-  <li><a href="#define">Define</a></li>
-  <li><a href="#ideate">Ideate</a></li>
-  <li><a href="#prototype">Prototype</a></li>
-  <li><a href="#testing">Testing</a></li>
-</ul>
-  </nav>
+  {/* Tombol Hamburger untuk HP */}
+  <button
+    className="menu-toggle"
+    onClick={() => setMenuOpen(!menuOpen)}
+    aria-label="Toggle navigation"
+    aria-expanded={menuOpen}
+  >
+    {menuOpen ? "✕" : "☰"}
+  </button>
+
+  {/* Menu Navigasi */}
+  <ul className={`nav-links ${menuOpen ? "active" : ""}`}>
+    <li>
+      <a href="#empathize" onClick={() => setMenuOpen(false)}>
+        Empathize
+      </a>
+    </li>
+    <li>
+      <a href="#define" onClick={() => setMenuOpen(false)}>
+        Define
+      </a>
+    </li>
+    <li>
+      <a href="#ideate" onClick={() => setMenuOpen(false)}>
+        Ideate
+      </a>
+    </li>
+    <li>
+      <a href="#prototype" onClick={() => setMenuOpen(false)}>
+        Prototype
+      </a>
+    </li>
+    <li>
+      <a href="#testing" onClick={() => setMenuOpen(false)}>
+        Testing
+      </a>
+    </li>
+  </ul>
+</nav>
+
     
   {/* HERO SECTION */}
    <section className="hero">
@@ -417,12 +454,11 @@ export default function Home() {
       </div>
 
       <div className="test-profile">
-        <h3>Pengujian Aplikasi Shopora</h3>
-        <p>Usability Testing</p>
+        <h3>Widya Ony Yusnita Rahayu</h3>
+        <p>Mahasiswa, 19 Tahun</p>
         <p>
-          Evaluasi pengalaman pelaku UMKM
-          dan konsumen dalam menggunakan
-          prototype Shopora.
+          Widya adalah pengguna yang cerdas dan 
+          selektif dalam berbelanja online.
         </p>
       </div>
 
@@ -430,29 +466,36 @@ export default function Home() {
       <div className="test-card">
         <h3>Feedback Pengguna</h3>
 
+        
         <div className="feedback-item">
-          <strong>Q1: Pengelolaan Inventaris</strong>
+          <strong>Q1: Apakah fitur pengelolaan stok mudah digunakan?</strong>
           <p>
-            Apakah fitur penambahan produk dan
-            pengelolaan stok mudah digunakan?
+            Ya, fitur pengelolaan stok mudah digunakan karena
+            memiliki tampilan yang sederhana, informasi yang
+            jelas, serta memudahkan pengguna dalam menambahkan
+            produk dan memperbarui jumlah stok.
           </p>
         </div>
 
         <div className="feedback-item">
-          <strong>Q2: Antarmuka Aplikasi</strong>
+          <strong>Q2: Apakah tampilan dan navigasi Shopora mudah dipahami?</strong>
           <p>
-            Apakah tampilan dan navigasi Shopora
-            mudah dipahami?
+            Ya, tampilan Shopora menarik, modern, dan mudah
+            dipahami. Susunan menu serta ikon membantu pengguna
+            menemukan fitur yang dibutuhkan tanpa kesulitan.
           </p>
         </div>
 
         <div className="feedback-item">
-          <strong>Q3: Kepercayaan Transaksi</strong>
+          <strong>Q3: Apakah informasi transaksi memberikan rasa aman dan kepercayaan?</strong>
           <p>
-            Apakah informasi pesanan dan transaksi
-            memberikan rasa aman?
+            Ya, informasi transaksi disajikan secara jelas dan
+            terstruktur sehingga pengguna dapat memahami detail
+            pesanan, status pembayaran, serta proses pembelian
+            dengan lebih nyaman dan percaya diri.
           </p>
         </div>
+
       </div>
 
     </div>
