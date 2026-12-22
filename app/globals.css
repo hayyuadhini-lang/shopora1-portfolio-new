@@ -2,6 +2,21 @@ html{
   scroll-behavior:smooth;
 }
 
+/* FIX UKURAN SELURUH ELEMEN */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: hidden;
+}
+
 body{
   margin:0;
   font-family:Arial, sans-serif;
@@ -1771,4 +1786,57 @@ body{
     line-height: 1.7;
   }
 }
+
+
+/* FIX DEFINE SECTION - MOBILE */
+@media (max-width: 768px) {
+  .define-section {
+    width: 100%;
+    max-width: 100%;
+    padding: 70px 18px;
+    margin: 0;
+    background-color: #f8fafc;
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+
+  .define-container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-sizing: border-box;
+  }
+
+  .define-top-grid {
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .define-card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 25px 20px;
+    margin: 0;
+    box-sizing: border-box;
+  }
+
+  .priority-card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .priority-intro,
+  .priority-list li {
+    overflow-wrap: anywhere;
+    line-height: 1.7;
+  }
+}
+
 
